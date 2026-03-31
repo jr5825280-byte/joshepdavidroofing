@@ -1,8 +1,8 @@
 const stats = [
-  { value: "30+", label: "Years of Legacy" },
-  { value: "2,500+", label: "Luxury Projects" },
-  { value: "100%", label: "Client Referral Rate" },
-  { value: "24/7", label: "White-Glove Support" },
+  { value: "65+", label: "Years in Business" },
+  { value: "1955", label: "Est. in Linden, NJ" },
+  { value: "100%", label: "Licensed & Insured" },
+  { value: "Tri-State", label: "Service Area" },
 ];
 
 const Stats = () => (

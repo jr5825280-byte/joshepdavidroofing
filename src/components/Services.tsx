@@ -1,25 +1,35 @@
-import { Home, Building2, Wrench, Shield } from "lucide-react";
+import { Building2, Wrench, Shield, Layers, Droplets, HardHat } from "lucide-react";
 
 const services = [
   {
-    icon: Home,
-    title: "Luxury Residential",
-    desc: "Custom slate, tile, and architectural shingles that elevate curb appeal and value.",
+    icon: Building2,
+    title: "Commercial & Industrial Roofing",
+    desc: "Full-service roofing for schools, factories, retail stores, malls, churches, and apartment buildings.",
   },
   {
-    icon: Building2,
-    title: "Premium Commercial",
-    desc: "Rolex Company, Ace Sign Co., and other industry leaders trust our flat & metal systems.",
+    icon: Layers,
+    title: "TPO, EPDM & PVC Systems",
+    desc: "Single-ply membrane systems including TPO white roofs, EPDM, and PVC — approved installers of all major manufacturers.",
+  },
+  {
+    icon: HardHat,
+    title: "New Construction & Replacement",
+    desc: "Complete roof replacement and new construction with custom tapered insulation systems and modified bitumen.",
   },
   {
     icon: Wrench,
-    title: "Expert Repairs",
-    desc: "Fast, durable solutions that respect your time — no leaks, no shortcuts.",
+    title: "Repairs & Maintenance",
+    desc: "Fast, durable repairs and preventative maintenance programs to protect your investment.",
   },
   {
     icon: Shield,
-    title: "Preventative Maintenance",
-    desc: "Prolong the life of your investment with our biannual inspection program.",
+    title: "Metal Roofing & Shingles",
+    desc: "Metal roofing, architectural shingles, gutters, drains, and sheet metal — expertly installed.",
+  },
+  {
+    icon: Droplets,
+    title: "Roof Coating & Inspections",
+    desc: "Hybrid cold process built-up roof systems, roof coatings, and thorough inspections.",
   },
 ];
 
@@ -27,15 +37,15 @@ const Services = () => (
   <section id="services" className="py-24">
     <div className="container">
       <h2 className="font-display text-4xl md:text-5xl font-semibold text-center mb-4">
-        Bespoke Roofing Services
+        Our Roofing Services
       </h2>
       <div className="gold-border-line my-4" />
       <p className="text-center text-body max-w-2xl mx-auto mb-14 text-lg">
-        Residential estates, commercial landmarks, and everything in between —
-        executed with precision.
+        Commercial, industrial, and residential — executed with over six decades
+        of expertise.
       </p>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {services.map((s) => (
           <div
             key={s.title}
