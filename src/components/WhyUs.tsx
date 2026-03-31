@@ -3,23 +3,23 @@ import { Gem, Handshake, Clock, Heart } from "lucide-react";
 const features = [
   {
     icon: Gem,
-    title: "Premium Materials",
-    desc: "Slate, copper, metal, and high-end shingles — only the finest for your property.",
+    title: "60+ Years of Experience",
+    desc: "Opened in 1955, Joseph David Roofing continues to expand with full-service, professional roofing applications across the Tri-State Area.",
   },
   {
     icon: Handshake,
-    title: "Honest & Transparent",
-    desc: '"It was a pleasure doing business with honest, reliable, professional people." – Newstech NJ',
+    title: "Honest & Reliable",
+    desc: '"As always it was a pleasure doing business with honest, reliable, professional people." – Newstech NJ, Elizabeth',
   },
   {
     icon: Clock,
     title: "Timely & Responsive",
-    desc: '"Work completed in a timely manner, quality of work very good. Timely responses." – Roselle Park BOE',
+    desc: '"Work completed in a timely manner, quality of work very good. Timely responses to all inquiries." – Roselle Park BOE',
   },
   {
     icon: Heart,
     title: "Personalized Service",
-    desc: '"Mark was very nice to work with and took the time to answer our questions." – The Daly Family',
+    desc: '"Mark was very nice to work with and took the time to answer our questions." – Jennifer & Matthew Daly, Rahway',
   },
 ];
 
@@ -27,12 +27,12 @@ const WhyUs = () => (
   <section id="why-us" className="py-24">
     <div className="container">
       <h2 className="font-display text-4xl md:text-5xl font-semibold text-center mb-4">
-        Unmatched Luxury & Reliability
+        Why Choose Joseph David Roofing
       </h2>
       <div className="gold-border-line my-4" />
       <p className="text-center text-body max-w-2xl mx-auto mb-14 text-lg">
-        Joseph David Roofing — trusted by New Jersey's most discerning property
-        owners for decades.
+        Trusted by schools, factories, retail stores, community centers,
+        churches, and apartment buildings across New Jersey since 1955.
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

@@ -2,34 +2,49 @@ import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
-    text: "It was a pleasure doing business with honest, reliable, professional people. They did an excellent job and I would highly recommend them.",
-    name: "Newstech NJ",
+    text: "I have been with Joseph David for over thirty some years, so if I didn't like their work, I wouldn't have stayed with them.",
+    name: "Louis Clark",
     location: "Linden, NJ",
   },
   {
-    text: "Work completed in a timely manner, quality of work very good. Timely responses to all communications. Would definitely use again.",
-    name: "Roselle Park BOE",
-    location: "Roselle Park, NJ",
+    text: "As always it was a pleasure doing business with honest, reliable, professional people.",
+    name: "Newstech NJ",
+    location: "Elizabeth, NJ",
   },
   {
-    text: "Mark was very nice to work with and took the time to answer our questions. The crew was professional and the roof looks amazing.",
-    name: "The Daly Family",
+    text: "Your crew was very good and helpful in letting us keep the driveway open for our trucks and deliveries.",
+    name: "Rolex Company",
     location: "Summit, NJ",
   },
   {
-    text: "Joseph David Roofing exceeded all expectations. From the initial consultation to the final walkthrough, everything was handled with care and precision.",
-    name: "The Romano Estate",
+    text: "Mark was very nice to work with and took the time to answer our questions.",
+    name: "Jennifer & Matthew Daly",
+    location: "Rahway, NJ",
+  },
+  {
+    text: "Work completed in a timely manner, quality of work very good. Timely responses to all inquiries.",
+    name: "Roselle Park BOE",
+    location: "Garwood, NJ",
+  },
+  {
+    text: "Very pleased with the work, excellent job!",
+    name: "Ace Sign Co. Inc.",
     location: "Westfield, NJ",
   },
   {
-    text: "We've used them for three commercial properties now. Consistent quality, fair pricing, and they stand behind their work every time.",
-    name: "Ace Sign Co.",
-    location: "Cranford, NJ",
+    text: "I would highly recommend your company!",
+    name: "Patricia Merrill",
+    location: "Short Hills, NJ",
   },
   {
-    text: "After the storm damaged our slate roof, they responded within hours. The repair was flawless and our insurance process was seamless with their help.",
-    name: "The Henderson Family",
-    location: "Rahway, NJ",
+    text: "You are what I expected from a professional. You are my roofing company.",
+    name: "D&M Custom Construction LLC",
+    location: "New Providence, NJ",
+  },
+  {
+    text: "Job well done and I'm looking forward to seeing you again to finish another section of the building!",
+    name: "Sondek Inc.",
+    location: "Plainfield, NJ",
   },
 ];
 
@@ -37,12 +52,12 @@ const Testimonials = () => (
   <section id="reviews" className="py-24">
     <div className="container">
       <h2 className="font-display text-4xl md:text-5xl font-semibold text-center mb-4">
-        Client Love • 30+ Years of Trust
+        Client Testimonials
       </h2>
       <div className="gold-border-line my-4" />
       <p className="text-center text-body max-w-2xl mx-auto mb-14 text-lg">
-        Real experiences from our clients across Linden, Summit, Westfield,
-        Rahway, and beyond.
+        Real feedback from our clients across Linden, Summit, Westfield,
+        Rahway, Elizabeth, and beyond.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">

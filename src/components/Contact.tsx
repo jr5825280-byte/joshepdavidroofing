@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Globe } from "lucide-react";
 import { useState, FormEvent } from "react";
 
 const Contact = () => {
@@ -17,31 +17,36 @@ const Contact = () => {
             {/* Info */}
             <div>
               <h2 className="font-display text-3xl md:text-4xl font-semibold mb-6">
-                Elevate your property today
+                Get a Free Consultation
               </h2>
               <p className="text-body mb-8">
-                Experience the Joseph David difference — meticulous
-                craftsmanship, white-glove service, and absolute reliability.
-              </p>
-              <p className="text-sm text-muted-foreground mb-8">
-                Serving all New Jersey • Linden, Summit, Cranford, Westfield,
-                Princeton & beyond
+                Whether you need a new roof, repairs, or maintenance — our team
+                is ready to help. Serving the entire Tri-State Area since 1955.
               </p>
 
               <div className="space-y-6">
                 <div className="flex items-center gap-4">
-                  <Phone className="w-6 h-6 text-primary" />
-                  <span>(908) 555-7663 (ROOF)</span>
+                  <Phone className="w-6 h-6 text-primary flex-shrink-0" />
+                  <a href="tel:+19089250007" className="hover:text-primary transition-colors">
+                    (908) 925-0007
+                  </a>
                 </div>
                 <div className="flex items-center gap-4">
-                  <Mail className="w-6 h-6 text-primary" />
-                  <span>concierge@josephdavidroofing.com</span>
+                  <Globe className="w-6 h-6 text-primary flex-shrink-0" />
+                  <a href="https://www.jdavidroofing.net" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                    www.jdavidroofing.net
+                  </a>
                 </div>
                 <div className="flex items-center gap-4">
-                  <MapPin className="w-6 h-6 text-primary" />
-                  <span>Licensed • Insured • GAF Master Elite™</span>
+                  <MapPin className="w-6 h-6 text-primary flex-shrink-0" />
+                  <span>Linden, NJ • Serving the Tri-State Area</span>
                 </div>
               </div>
+
+              <p className="text-sm text-muted-foreground mt-8">
+                Fully Licensed & Insured • Approved Installers of All Major
+                Manufacturers
+              </p>
             </div>
 
             {/* Form */}
@@ -53,7 +58,7 @@ const Contact = () => {
                       Thank you!
                     </p>
                     <p className="text-body">
-                      We'll be in touch within 24 hours.
+                      We'll be in touch shortly.
                     </p>
                   </div>
                 </div>
@@ -85,7 +90,7 @@ const Contact = () => {
                     type="submit"
                     className="w-full bg-primary text-primary-foreground font-bold py-3.5 rounded-full text-base hover:bg-gold-dark transition-colors"
                   >
-                    Request Free Estimate →
+                    Request Free Consultation →
                   </button>
                 </form>
               )}
